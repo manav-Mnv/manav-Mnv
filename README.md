@@ -119,8 +119,8 @@
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](https://github.com/manav-Mnv/swifters/pull/1) in [manav-Mnv/swifters](https://github.com/manav-Mnv/swifters)
-2. 💪 Opened PR [#23](https://github.com/manav-Mnv/puma/pull/23) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
+1. 💪 Opened PR [#25](https://github.com/manav-Mnv/puma/pull/25) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
+2. 💪 Opened PR [#24](https://github.com/manav-Mnv/puma/pull/24) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
 3. 🎉 Merged PR [#22](https://github.com/manav-Mnv/puma/pull/22) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
 4. 💪 Opened PR [#22](https://github.com/manav-Mnv/puma/pull/22) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
 5. 💪 Opened PR [#21](https://github.com/manav-Mnv/puma/pull/21) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
