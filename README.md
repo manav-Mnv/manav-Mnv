@@ -119,12 +119,12 @@
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#25](https://github.com/manav-Mnv/puma/pull/25) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
-2. 💪 Opened PR [#24](https://github.com/manav-Mnv/puma/pull/24) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
-3. 🎉 Merged PR [#22](https://github.com/manav-Mnv/puma/pull/22) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
-4. 💪 Opened PR [#22](https://github.com/manav-Mnv/puma/pull/22) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
-5. 💪 Opened PR [#21](https://github.com/manav-Mnv/puma/pull/21) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
-6. 🎉 Merged PR [#20](https://github.com/manav-Mnv/puma/pull/20) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
+1. 🎉 Merged PR [#25](https://github.com/manav-Mnv/puma/pull/25) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
+2. 🎉 Merged PR [#28](https://github.com/manav-Mnv/puma/pull/28) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
+3. 🎉 Merged PR [#27](https://github.com/manav-Mnv/puma/pull/27) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
+4. ℹ️ Assigned PR [#28](https://github.com/manav-Mnv/puma/pull/28) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
+5. 💪 Opened PR [#28](https://github.com/manav-Mnv/puma/pull/28) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
+6. ℹ️ Assigned PR [#27](https://github.com/manav-Mnv/puma/pull/27) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
 <!--END_SECTION:activity-->
 
 <sub>Updated automatically every 6 hours.</sub>
