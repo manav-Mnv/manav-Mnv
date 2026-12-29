@@ -119,12 +119,12 @@
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#92](https://github.com/manav-Mnv/puma/pull/92#issuecomment-8157142702) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
-2. 🎉 Merged PR [#91](https://github.com/manav-Mnv/puma/pull/91) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
-3. 💪 Opened PR [#91](https://github.com/manav-Mnv/puma/pull/91) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
-4. 🗣 Commented on [#83](https://github.com/manav-Mnv/puma/pull/83#issuecomment-8130061540) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
-5. ❌ Closed PR [#87](https://github.com/manav-Mnv/puma/pull/87) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
-6. 🗣 Commented on [#87](https://github.com/manav-Mnv/puma/pull/87#issuecomment-8130060486) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
+1. 🗣 Commented on [#93](https://github.com/manav-Mnv/puma/issues/93#issuecomment-8197447032) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
+2. 🔒 Closed issue [#93](https://github.com/manav-Mnv/puma/issues/93) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
+3. 🎉 Merged PR [#99](https://github.com/manav-Mnv/puma/pull/99) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
+4. 💪 Opened PR [#99](https://github.com/manav-Mnv/puma/pull/99) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
+5. 🗣 Commented on [#93](https://github.com/manav-Mnv/puma/issues/93#issuecomment-8194270623) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
+6. 🎉 Merged PR [#97](https://github.com/manav-Mnv/puma/pull/97) in [manav-Mnv/puma](https://github.com/manav-Mnv/puma)
 <!--END_SECTION:activity-->
 
 <sub>Updated automatically every 6 hours.</sub>
